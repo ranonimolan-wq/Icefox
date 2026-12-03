@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [161.0.1] - 2026-12-03
+
+### Automated GeckoView Update
+- Bumped GeckoView / `version.txt` from `161.0` to `161.0.1` (Firefox stable track).
+- Pinned GeckoView artifact `161.0.20261130185826` (via `buildid.h`).
+- No fork features were changed; the full Icefox feature set is preserved.
+- Release: `v161.0.1` with per-ABI APKs (`arm64-v8a`, `armeabi-v7a`, `x86_64`) and SHA-256 checksums.
+
 ## [161.0] - 2026-11-24
 
 ### Automated GeckoView Update
